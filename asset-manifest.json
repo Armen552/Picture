@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/Picture/static/css/main.215fcc22.css",
+    "main.js": "/Picture/static/js/main.bc62b561.js",
+    "static/media/2.jpg": "/Picture/static/media/2.df1aa72af926e1c6cf04.jpg",
+    "static/media/6.jpg": "/Picture/static/media/6.8199dd5b9ef0c2556903.jpg",
+    "static/media/10.jpg": "/Picture/static/media/10.aebe1e154cb3ed839097.jpg",
+    "static/media/nkar.jpg": "/Picture/static/media/nkar.70a0d5b64c3adbb2284f.jpg",
+    "static/media/21.jpg": "/Picture/static/media/21.ead92e67f9d05f684cc8.jpg",
+    "static/media/15.jpg": "/Picture/static/media/15.63b01df2f954ac059bea.jpg",
+    "static/media/16.jpg": "/Picture/static/media/16.63b01df2f954ac059bea.jpg",
+    "static/media/23.jpg": "/Picture/static/media/23.a6afad2d1eb7a39c6cd6.jpg",
+    "static/media/24.jpg": "/Picture/static/media/24.901d08e4c65b23808b8a.jpg",
+    "static/media/7.jpg": "/Picture/static/media/7.c7751a4c7cff5b5d38a3.jpg",
+    "static/media/17.jpg": "/Picture/static/media/17.bfacb3b84b2c70e295f0.jpg",
+    "static/media/3.jpg": "/Picture/static/media/3.b72ebc8c13793882e942.jpg",
+    "static/media/4.jpg": "/Picture/static/media/4.94a0ece34e20616ff2a1.jpg",
+    "static/media/12.jpg": "/Picture/static/media/12.1a7f840e60e41a52f37f.jpg",
+    "static/media/9.jpg": "/Picture/static/media/9.43b12b50162461538ccc.jpg",
+    "static/media/18.jpg": "/Picture/static/media/18.e55ed61eb2443ce2c4d1.jpg",
+    "static/media/8.jpg": "/Picture/static/media/8.2c27fc0bf33b36125ce0.jpg",
+    "static/media/19.jpg": "/Picture/static/media/19.8cf5fcaa2d8a74c6436f.jpg",
+    "static/media/1.jpg": "/Picture/static/media/1.2c6ab795aaaf58f38e88.jpg",
+    "static/media/5.jpg": "/Picture/static/media/5.477d4af6a476ee0ccef1.jpg",
+    "static/media/22.jpg": "/Picture/static/media/22.4ce52bfcc126720a4322.jpg",
+    "static/media/11.jpg": "/Picture/static/media/11.48cfb26268311f78cfe9.jpg",
+    "static/media/20.jpg": "/Picture/static/media/20.48cfb26268311f78cfe9.jpg",
+    "static/media/14.jpg": "/Picture/static/media/14.1c8aa797a15a77895d87.jpg",
+    "static/media/13.jpg": "/Picture/static/media/13.abdff6988859781fed90.jpg",
+    "index.html": "/Picture/index.html",
+    "main.215fcc22.css.map": "/Picture/static/css/main.215fcc22.css.map",
+    "main.bc62b561.js.map": "/Picture/static/js/main.bc62b561.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.215fcc22.css",
+    "static/js/main.bc62b561.js"
+  ]
+}
